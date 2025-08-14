@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+  <section class="container">
+    <h1>To-do List</h1>
+    <div>
+      <input type="text" id="inserirTarefa" placeholder="Tarefa">
+      <input type="time" name="time" id="time">
+      <button class="add">Adicionar</button>
+    </div>
+    <div>
+      <table style="width:100%">
+        <thead>
+        <th>Tarefa</th>
+        <th>Horario</th>
+        <th>Status</th>
+        <th></th>
+        </thead>
+        <tbody id="tabela">
+
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+
+</html>

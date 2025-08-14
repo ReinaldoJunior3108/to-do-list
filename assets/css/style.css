@@ -1,0 +1,129 @@
+/* Importando uma fonte do Google Fonts (Opcional, mas recomendado) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+/* --- Estilos Gerais --- */
+* {
+  box-sizing: border-box;
+  outline: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f2f5; /* Um cinza claro para o fundo */
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 50px;
+}
+
+/* --- Container Principal --- */
+.container {
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* --- Seção de Adicionar Tarefa --- */
+.container div:first-of-type {
+  display: flex;
+  gap: 10px; /* Espaçamento entre os inputs e o botão */
+  margin-bottom: 25px;
+}
+
+input[type="text"],
+input[type="time"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+input[type="text"] {
+  flex-grow: 2; /* Faz o input de texto ocupar mais espaço */
+}
+
+input[type="time"] {
+  flex-grow: 1;
+}
+
+/* Melhora a aparência do foco nos inputs */
+input[type="text"]:focus,
+input[type="time"]:focus {
+  border-color: #3498db;
+}
+
+.add {
+  padding: 12px 20px;
+  border: none;
+  background-color: #3498db; /* Azul como cor primária */
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.status{
+  padding: 12px 20px;
+  border: none;
+  background-color: #34db6e; /* Azul como cor primária */
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add:hover {
+  background-color: #2980b9; /* Um azul um pouco mais escuro no hover */
+}
+
+/* --- Tabela de Tarefas --- */
+table {
+  width: 100%;
+  border-collapse: collapse; /* Remove o espaçamento entre as bordas */
+  text-align: left;
+}
+
+thead th {
+  background-color: #ecf0f1; /* Cor de fundo para o cabeçalho */
+  padding: 12px 15px;
+  font-weight: 500;
+  color: #7f8c8d;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+
+}
+
+/* Estilos que serão aplicados quando você adicionar tarefas com JS */
+tbody td {
+  padding: 15px;
+  border-bottom: 1px solid #ecf0f1; /* Linha separadora entre tarefas */
+  vertical-align: middle;
+}
+
+tbody tr:last-child td {
+  border-bottom: none; /* Remove a borda da última tarefa */
+}
+
+tbody tr.completed {
+}
