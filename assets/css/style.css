@@ -22,7 +22,7 @@ body {
 
 /* --- Container Principal --- */
 .container {
-  max-width: 600px;
+  max-width: 800px;
   width: 100%;
   margin: 0 auto;
   padding: 25px;
@@ -39,7 +39,7 @@ h1 {
 }
 
 /* --- Seção de Adicionar Tarefa --- */
-.container div:first-of-type {
+.inputs {
   display: flex;
   gap: 10px; /* Espaçamento entre os inputs e o botão */
   margin-bottom: 25px;
@@ -81,13 +81,8 @@ input[type="time"]:focus {
   transition: background-color 0.3s;
 }
 .status{
-  padding: 12px 20px;
-  border: none;
   background-color: #34db6e; /* Azul como cor primária */
   color: white;
-  font-size: 16px;
-  font-weight: 500;
-  border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.3s;
 }
@@ -126,4 +121,86 @@ tbody tr:last-child td {
 }
 
 tbody tr.completed {
+}
+.dropdown-menu{
+  position: relative;
+}
+.dropContent{
+  background-color: #ecf0f1;
+  position: absolute;
+  top: 110%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex-direction: column;
+  z-index: 998;
+}
+.dropContent.open {
+  display:flex;
+}
+.dropContent button {
+  padding: 5px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 2px;
+  transition: background-color 1s;
+}
+.removeButton{
+  background-color: #ff0000;
+  color: white;
+}
+.drop{
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: 900;
+  transition: background-color 1s;
+}
+.drop:hover {
+  background-color: #ffd108;
+}
+.modalContainer{
+  display: none;
+  position: fixed;
+  width: 100dvw;
+  height: 100dvh;
+  backdrop-filter: blur(5px);
+  z-index: 999;
+}
+.modalContainer.active{
+  display: block;
+}
+.modal{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  height: 200px;
+  border-radius: 1rem;
+  background-color: #ffffff;
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.edit {
+  padding: 12px 20px;
+  border: none;
+  background-color: #3adb34; /* Azul como cor primária */
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.inputsModal {
+  display: flex;
+  gap: 10px; /* Espaçamento entre os inputs e o botão */
+  margin-bottom: 25px;
 }

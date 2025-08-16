@@ -10,12 +10,20 @@
 </head>
 
 <body>
-
+ <div class="modalContainer ">
+   <div class="modal">
+     <div class="inputsModal">
+       <input type="text" id="editTask" placeholder="Tarefa">
+       <input type="time" name="time" id="editTime">
+       <button class="edit">Editar</button>
+     </div>
+   </div>
+ </div>
   <section class="container">
     <h1>To-do List</h1>
-    <div>
-      <input type="text" id="inserirTarefa" placeholder="Tarefa">
-      <input type="time" name="time" id="time">
+    <div class="inputs">
+      <input type="text" id="inputTask" placeholder="Tarefa">
+      <input type="time" name="time" id="inputTime">
       <button class="add">Adicionar</button>
     </div>
     <div>
@@ -26,8 +34,7 @@
         <th>Status</th>
         <th></th>
         </thead>
-        <tbody id="tabela">
-
+        <tbody id="taskTable">
         </tbody>
       </table>
     </div>
